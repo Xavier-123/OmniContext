@@ -1,0 +1,9 @@
+openai
+langgraph
+langchain_core
+langchain_openai
+langchain_community
+langchain_chroma
+
+# cd third_party/PromptWizard & pip install -e .
+# cd third_party/textgrad & pip install -e .
